@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Boda de Elizabeth y Edder</title>
 <meta property="og:title" content="Elizabeth & Edder · 27 de febrero de 2027">
-<meta property="og:image" content="assets/1.jpg">
+<meta property="og:image" content="assets/10.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
@@ -51,7 +51,7 @@ section{padding:110px 0}
 
 /* Entrada con foto */
 #intro{position:fixed;inset:0;z-index:9999;background:#1d1812;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;overflow:hidden;transition:opacity 1.2s ease,visibility 1.2s}
-#intro .bgb{position:absolute;inset:0;background:url(assets/1.jpg) center/cover;animation:kb 24s ease-out infinite alternate}
+#intro .bgb{position:absolute;inset:0;background:url(assets/10.jpg) center/cover;animation:kb 24s ease-out infinite alternate}
 #intro::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.15) 40%,rgba(0,0,0,.7))}
 #enter{position:relative;z-index:2;margin-bottom:8vh;opacity:0;transform:translateY(20px);transition:1s var(--ease);background:rgba(0,0,0,.25);color:#fff;border-color:#fff}
 #enter.show{opacity:1;transform:none}
@@ -59,7 +59,7 @@ section{padding:110px 0}
 #intro.out{opacity:0;visibility:hidden}
 
 .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;overflow:hidden;background:#000}
-.hero-bg{position:absolute;inset:-6%;background:url(assets/1.jpg) center/cover;animation:kb 24s ease-out infinite alternate;will-change:transform}
+.hero-bg{position:absolute;inset:-6%;background:url(assets/10.jpg) center/cover;animation:kb 24s ease-out infinite alternate;will-change:transform}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.12)}}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.55) 50%,rgba(0,0,0,.8))}
 .hero-in{position:relative;z-index:2;padding:24px}
@@ -91,6 +91,7 @@ section{padding:110px 0}
 .venue{margin-top:60px}
 .venue h3{font-size:2rem;margin:10px 0 4px}
 .addr{font-size:1.1rem;color:var(--g);font-style:italic;margin-bottom:6px}
+.day{font:400 .72rem var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gr);margin-top:8px}
 .time{font:300 1.6rem var(--serif);font-style:italic;margin-bottom:22px}
 .map{height:260px;border:0;width:100%;filter:sepia(.25) saturate(.8);margin-bottom:20px}
 
@@ -110,12 +111,14 @@ section{padding:110px 0}
 .sw{display:flex;flex-direction:column;align-items:center;gap:6px;font:400 .6rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--g)}
 .sw i{position:relative;width:38px;height:38px;border-radius:50%;border:1px solid var(--g);display:block}
 .sw.no i::after{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;width:1.5px;background:var(--k);transform:rotate(45deg)}
-.strict{font:500 .78rem var(--sans);letter-spacing:.22em;text-transform:uppercase;margin-top:30px;line-height:2}
+.adults{margin:40px auto 0;max-width:420px;padding:26px 22px;border:1px solid var(--g)}
+.adults i{font-size:1.4rem;color:var(--gr)}
+.adults .sans{margin-top:12px;font-weight:500;color:var(--k)}
+.adults p:last-child{font-size:1.15rem;font-style:italic;color:var(--g);margin-top:8px;line-height:1.5}
 
 .gal{columns:2;column-gap:10px;max-width:1000px;margin:50px auto 0;padding:0 10px}
 .gal .ph{break-inside:avoid;margin-bottom:10px;cursor:zoom-in}
 
-.sp{margin:34px auto;border-radius:12px;overflow:hidden;max-width:560px}
 .qr{width:150px;margin:26px auto;padding:8px;background:#fff;border:1px solid var(--k)}
 .box{border:1px solid var(--g);padding:44px 28px;margin-top:40px;text-align:left;background:var(--w)}
 .box h2{text-align:center}
@@ -179,7 +182,7 @@ section,.hero,footer{overflow-x:clip}
     <p class="sans rv">Con la bendición de nuestros padres</p>
     <div class="fam">
       <div class="rv"><h3>Padres de la novia</h3><p>Jesús De Luna Gámez <svg class="cross" viewBox="0 0 12 18" aria-hidden="true"><path d="M6 1v16M2 5.5h8"/></svg><br>Sixta Rivera Presas</p></div>
-      <div class="rv"><h3>Padres del novio</h3><p>Jesús Carlos Almaguer Arizpe<br>Silvia Oralia Valles Reveles</p></div>
+      <div class="rv"><h3>Padres del novio</h3><p>Jesús Carlos Almaguer Arizpe <svg class="cross" viewBox="0 0 12 18" aria-hidden="true"><path d="M6 1v16M2 5.5h8"/></svg><br>Silvia Oralia Valles Reveles</p></div>
     </div>
   </div>
 </section>
@@ -233,6 +236,19 @@ section,.hero,footer{overflow-x:clip}
       <iframe class="map" loading="lazy" allowfullscreen title="Mapa recepción" src="https://maps.google.com/maps?q=Legado+Eventos+Av+las+Huertas+951-S+66362+Santa+Catarina+N.L.&output=embed"></iframe>
       <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Legado+Eventos+Av+las+Huertas+951-S+66362+Santa+Catarina+N.L."><i class="fa-solid fa-location-dot"></i> Cómo llegar</a>
     </div>
+
+    <div class="rule rv" style="margin-top:80px"></div>
+
+    <div class="venue rv" style="margin-top:20px">
+      <i class="fa-solid fa-sun" style="font-size:1.6rem"></i>
+      <p class="sans" style="margin-top:12px">Tornaboda</p>
+      <h3>Quinta La Majada</h3>
+      <p class="addr">Nogales, La Huasteca</p>
+      <p class="day">Domingo 28 de febrero</p>
+      <p class="time">3:00 p.m.</p>
+      <iframe class="map" loading="lazy" allowfullscreen title="Mapa tornaboda" src="https://maps.google.com/maps?q=Quinta+La+Majada+Nogales+La+Huasteca+Santa+Catarina+N.L.&output=embed"></iframe>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Quinta+La+Majada+Nogales+La+Huasteca+Santa+Catarina+N.L."><i class="fa-solid fa-location-dot"></i> Cómo llegar</a>
+    </div>
   </div>
 </section>
 
@@ -247,6 +263,7 @@ section,.hero,footer{overflow-x:clip}
       <div class="it"><span class="ic"><i class="fa-solid fa-heart"></i></span><div class="t">20:00</div><div class="e">Primer vals de esposos</div></div>
       <div class="it"><span class="ic"><i class="fa-solid fa-utensils"></i></span><div class="t">21:00</div><div class="e">Cena</div></div>
       <div class="it"><span class="ic"><i class="fa-solid fa-compact-disc"></i></span><div class="t">22:00</div><div class="e">¡Todos a bailar!</div></div>
+      <div class="it"><span class="ic"><i class="fa-solid fa-moon"></i></span><div class="t">2:00 A.M.</div><div class="e">Fin del evento</div></div>
     </div>
   </div>
 </section>
@@ -276,6 +293,11 @@ section,.hero,footer{overflow-x:clip}
     </div>
     <div class="rule rv"></div>
     <p class="rv">Este día queremos celebrarlo con las personas que más queremos. Agradecemos que respetes el número de lugares reservados para tu invitación.</p>
+    <div class="adults rv">
+      <i class="fa-solid fa-champagne-glasses"></i>
+      <p class="sans">Evento exclusivo para adultos</p>
+      <p>Con todo cariño, les pedimos que esta noche sea solo para adultos. Agradecemos su comprensión.</p>
+    </div>
   </div>
 </section>
 
@@ -308,17 +330,9 @@ section,.hero,footer{overflow-x:clip}
   </div>
 </section>
 
-<!-- MÚSICA Y GALERÍA EN VIVO -->
+<!-- GALERÍA EN VIVO -->
 <section class="dark">
   <div class="wrap">
-    <h2 class="rv">Nuestra playlist</h2>
-    <p class="rv" style="margin-top:16px">Agrega las canciones que quieres bailar con nosotros.</p>
-    <div class="sp rv">
-      <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/0Z2WeNas7hMhuG9mltEg3s?utm_source=generator&si=59425def72fc4422" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-    </div>
-    <a class="btn rv" target="_blank" rel="noopener" href="https://open.spotify.com/playlist/0Z2WeNas7hMhuG9mltEg3s?si=1652c1d8e9ac4cff&pt=33ef8d1ef357c83fd9a0d4771659ff1c"><i class="fa-brands fa-spotify"></i> Agregar canciones</a>
-
-    <div class="rule rv" style="margin-top:80px"></div>
     <h2 class="rv">Galería en vivo</h2>
     <p class="rv" style="margin-top:16px">Queremos ver la boda a través de tus ojos. Escanea el código para compartir tus fotos y videos.</p>
     <img class="qr rv zoom" alt="QR galería" src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F1EyWwyMXiBYU9IEdyjX5hvpmqUxa0YuK5%3Fusp%3Dsharing">
@@ -329,7 +343,7 @@ section,.hero,footer{overflow-x:clip}
 <!-- RSVP -->
 <section>
   <div class="wrap">
-    <div class="ph full rv zoom" style="filter:none;margin-bottom:60px"><img src="assets/10.jpg" alt=""></div>
+    <div class="ph full rv zoom" style="filter:none;margin-bottom:60px"><img src="assets/1.jpg" alt=""></div>
     <div class="box rv">
       <h2>Confirmar asistencia</h2>
       <div class="rule"></div>
@@ -484,9 +498,9 @@ function sendWishes(){
   open(`https://wa.me/${WA}?text=${encodeURIComponent(`¡Hola Elizabeth y Edder! ${from}Les dejo este mensaje:\n\n"${w}"`)}`,'_blank');
 }
 
-/* Archivo de calendario (17:00 hora de Nuevo León = 23:00 UTC) */
+/* Archivo de calendario (17:00 hora de Nuevo León = 23:00 UTC; fin 2:00 a.m. = 08:00 UTC) */
 function ics(){
-  const c=`BEGIN:VCALENDAR\nVERSION:2.0\nPRODID:-//Boda Elizabeth y Edder//ES\nBEGIN:VEVENT\nUID:boda-elizabeth-edder-2027@invytia\nDTSTAMP:20261207T000000Z\nDTSTART:20270227T230000Z\nDTEND:20270228T080000Z\nSUMMARY:Boda de Elizabeth y Edder\nLOCATION:Capilla de la Sagrada Familia\\, Av. Las Huertas 951-S\\, Cd. Santa Catarina\\, N.L.\nDESCRIPTION:Misa 5:00 p.m. Recepción 7:00 p.m. en Legado Eventos. Código de vestimenta: formal.\nEND:VEVENT\nEND:VCALENDAR`;
+  const c=`BEGIN:VCALENDAR\nVERSION:2.0\nPRODID:-//Boda Elizabeth y Edder//ES\nBEGIN:VEVENT\nUID:boda-elizabeth-edder-2027@invytia\nDTSTAMP:20261207T000000Z\nDTSTART:20270227T230000Z\nDTEND:20270228T080000Z\nSUMMARY:Boda de Elizabeth y Edder\nLOCATION:Capilla de la Sagrada Familia\\, Av. Las Huertas 951-S\\, Cd. Santa Catarina\\, N.L.\nDESCRIPTION:Misa 5:00 p.m. Recepción 7:00 p.m. en Legado Eventos. Fin del evento 2:00 a.m. Código de vestimenta: formal. Evento exclusivo para adultos. Tornaboda: domingo 28 de febrero\\, 3:00 p.m.\\, Quinta La Majada (Nogales\\, La Huasteca).\nEND:VEVENT\nEND:VCALENDAR`;
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([c],{type:'text/calendar;charset=utf-8'}));
   a.download='Boda_Elizabeth_y_Edder.ics';document.body.appendChild(a);a.click();a.remove();
 }
